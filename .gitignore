@@ -1,0 +1,14 @@
+# Datasets (CSV crudos y procesados)
+data/*.csv
+*.csv
+
+# Python y entornos virtuales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter y variables de entorno
+.ipynb_checkpoints/
+.env
